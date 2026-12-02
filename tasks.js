@@ -30,3 +30,13 @@ console.log(averageMarks.toFixed(2));
 var theNumber = 119;
 var theReminder = 119 % 5;
 console.log(theReminder)
+
+
+
+// task 4: explain what will and why!?
+
+var a = isNaN('11');  // false beacse isNaN converts it into number before checking
+var b = isNaN(2-10);  // false because -8 is also a number
+
+console.log(typeof a);
+console.log(b)
