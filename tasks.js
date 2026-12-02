@@ -10,3 +10,16 @@ var willReturn = iGiveMoney - totalPrice;
 
 console.log(willReturn, 'tk')
 
+
+// task 2: Write a program to calculate the average marks of Mathematics, Biology, Chemistry, Physics, and Bangla of a student.
+
+mathematicsMarks = 75.25;
+biologyMarks = 65;
+chemestryMarks = 80;
+physicsMarks = 35.45;
+banglaMarks = 99.50;
+
+sumOfMarks = mathematicsMarks + biologyMarks + chemestryMarks + physicsMarks + banglaMarks;
+averageMarks = sumOfMarks / 5;
+
+console.log(averageMarks.toFixed(2))
