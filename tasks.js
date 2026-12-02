@@ -22,4 +22,11 @@ banglaMarks = 99.50;
 sumOfMarks = mathematicsMarks + biologyMarks + chemestryMarks + physicsMarks + banglaMarks;
 averageMarks = sumOfMarks / 5;
 
-console.log(averageMarks.toFixed(2))
+console.log(averageMarks.toFixed(2));
+
+
+// task 3: You task is to divide the given number by 5 and show the remainder as the output.
+
+var theNumber = 119;
+var theReminder = 119 % 5;
+console.log(theReminder)
