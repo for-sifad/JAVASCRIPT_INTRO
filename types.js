@@ -1,11 +1,11 @@
 // string
-name = 'Sifad';
+var name = 'Sifad';
 
 // numeric
-age = 19;
+var age = 19;
 
 // boolean
-istrue = true;
+var istrue = true;
 
 console.log(typeof name); // string
 console.log(typeof age); // number
