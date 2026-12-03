@@ -38,7 +38,7 @@ else if (BMI >= 18.5 && BMI <= 24.9) {
 else if (BMI >= 25 && BMI <= 29.9) {
     console.log('you are overweight.')
 }
-else{
+else {
     console.log('you are obses.')
 }
 
@@ -55,18 +55,56 @@ Create a simple JavaScript program that takes a student's score as input and ret
 
 const score = 78;
 
-if(score >= 90){
+if (score >= 90) {
     console.log('A')
 }
-else if(score >=80  && score <= 89){
+else if (score >= 80 && score <= 89) {
     console.log('B')
 }
-else if(score >=70  && score <= 79){
+else if (score >= 70 && score <= 79) {
     console.log('C')
 }
-else if(score >=60  && score <= 69){
+else if (score >= 60 && score <= 69) {
     console.log('D')
 }
-else{
+else {
     console.log('F')
 }
+
+
+/***
+if you get more then 80 then inside your friend score. 
+    If your friend get more than 80. then go for a lunch. 
+    if your friend get below 80 but greater than or equal 60 then tell your friend, good luck next time. 
+    if your friend get less than 60 but more than or equal to 40 then, keep your friend's message unseen.
+    if your friend get less than 40, block your friend
+if you get less than 80 go to home and sleep and act sad
+Note: 
+use nested if-else-if-else
+*/
+
+const myScore = 80;
+const myFriendScore = 41;
+
+if (myScore >= 80) {
+    if (myFriendScore >= 80) {
+        console.log('go for a lunch.')
+    }
+    else {
+        if (myFriendScore >= 60) {
+            console.log('tell your friend, good luck next time.')
+        }
+        else {
+            if (myFriendScore < 60 && myFriendScore >= 40) {
+                console.log("keep your friend's message unseen.")
+            }
+            else{
+                console.log('block your friend')
+            }
+        }
+    }
+}
+else {
+    console.log('go to home and sleep and act sad.')
+}
+
