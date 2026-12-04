@@ -50,3 +50,13 @@ for (let i = 1; i <= 30; i++) {
         console.log(i);
     };
 };
+
+// sum number wich are divisibale by 3 or 5
+let sum = 0;
+for (let i = 0; i <= 30; i++) {
+    if (i % 3 === 0 || i % 5 === 0) {
+        sum = sum + i;
+    };
+};
+
+console.log(sum);
