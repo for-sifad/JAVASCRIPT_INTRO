@@ -14,3 +14,36 @@ console.log(fruits);
 
 
 
+/**
+1. Add or remove elements
+- Declare an array of 3 tourist destinations
+- Add a new tourist destination to your tourist array
+- Add two more to your array
+- Remove the last tourist destination you have added
+- display the final array as output
+ */
+
+const destinations = ['BoroStation', 'MiniCoxs', 'CoxsBazar'];
+
+destinations.push('Shajek');
+destinations.push('BnadorBon', 'LalBag');
+destinations.pop();
+console.log(destinations);
+
+
+
+/**
+1. Checking Array Membership with ‘includes’
+Instructions:
+- Create an array of books containing different book.
+- Use the includes method to check if the array contains a javascript book.
+- Print a message to the console indicating whether the element is present in the array or not.
+ */
+
+const books = ['Bangla', 'mathematics', 'English'];
+
+if(books.includes('Javascripts')){
+    console.log('Javascript book paisi.');
+}else{
+    console.log('Javascript book nai.')
+}
