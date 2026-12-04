@@ -39,3 +39,14 @@ while (evenNum <= 85) {
     evenNum += 2
 };
 console.log('sum', sum);
+
+
+// Generate a multiplication table for number 9.
+let multificationTable = [];
+let num = 1;
+while (num <= 10) {
+    let multification = 9 * num;
+    multificationTable.push(multification)
+    num++
+};
+console.log(multificationTable);
