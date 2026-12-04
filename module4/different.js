@@ -19,6 +19,7 @@ for (let i = 0; i <= 10; i++) {
     };
 };
 
+
 // divisible by 3
 for (let i = 1; i <= 30; i++) {
     if (i % 3 === 0) {
@@ -26,9 +27,18 @@ for (let i = 1; i <= 30; i++) {
     };
 };
 
+
 // divisibale by 5
 for (let i = 1; i <= 30; i++) {
     if (i % 5 === 0) {
+        console.log(i)
+    };
+};
+
+
+// divisibale by 3 or 5
+for (let i = 1; i <= 30; i++) {
+    if (i % 3 === 0 || i % 5 === 0) {
         console.log(i)
     };
 };
