@@ -15,7 +15,7 @@ console.log(fruits);
 
 
 /**
-1. Add or remove elements
+2. Add or remove elements
 - Declare an array of 3 tourist destinations
 - Add a new tourist destination to your tourist array
 - Add two more to your array
@@ -33,7 +33,7 @@ console.log(destinations);
 
 
 /**
-1. Checking Array Membership with ‘includes’
+3. Checking Array Membership with ‘includes’
 Instructions:
 - Create an array of books containing different book.
 - Use the includes method to check if the array contains a javascript book.
@@ -44,6 +44,24 @@ const books = ['Bangla', 'mathematics', 'English'];
 
 if(books.includes('Javascripts')){
     console.log('Javascript book paisi.');
-}else{
+}
+else{
     console.log('Javascript book nai.')
 }
+
+
+
+/**
+4. Checking if it's an Array
+Instructions:
+- Create different variables, each containing either an array or a non-array value.
+- Now use isArray to check if each variable is an array.
+- Print a message to the console indicating whether each variable is an array or not.
+ */
+const friends = ['sifad', 'saiful', 'juthi', 'jidni'];
+const iceCream = 'ro so go ll a';
+const isBCS = true;
+
+console.log(Array.isArray(friends));
+console.log(Array.isArray(iceCream));
+console.log(Array.isArray(isBCS));
