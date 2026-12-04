@@ -19,3 +19,13 @@ while (even <= 98) {
     console.log(even);
     even += 2
 };
+
+
+// Display sum of all the odd numbers from 91 to 129.
+let sum = 0;
+let oddNum = 92
+while (oddNum <= 129) {
+    sum = sum + oddNum;
+    oddNum += 2
+};
+console.log('sum:', sum);
