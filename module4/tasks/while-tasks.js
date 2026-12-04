@@ -33,7 +33,7 @@ console.log('sum:', sum);
 
 // Display sum of all the even numbers from 51 to 85.
 sum = 0;
-let evenNum =52;
+let evenNum = 52;
 while (evenNum <= 85) {
     sum = sum + evenNum;
     evenNum += 2
@@ -50,3 +50,11 @@ while (num <= 10) {
     num++
 };
 console.log(multificationTable);
+
+
+// Implement a countdown timer that counts down from 81 to 65.
+let count = 81;
+while (count >= 65) {
+    console.log(count);
+    count--;
+};
