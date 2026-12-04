@@ -29,3 +29,13 @@ while (oddNum <= 129) {
     oddNum += 2
 };
 console.log('sum:', sum);
+
+
+// Display sum of all the even numbers from 51 to 85.
+sum = 0;
+let evenNum =52;
+while (evenNum <= 85) {
+    sum = sum + evenNum;
+    evenNum += 2
+};
+console.log('sum', sum);
