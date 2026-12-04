@@ -6,3 +6,8 @@ while(num <= 10){
     console.log(sum)
     num ++;
 }
+
+for(let i = 0; i <= 10; i++){
+    sum = sum + i;
+    console.log(sum)
+}
