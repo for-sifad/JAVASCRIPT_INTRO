@@ -1,6 +1,6 @@
-for(let i =0; i <= 20; i++){
+for (let i = 0; i <= 20; i++) {
 
-    if(i > 10) {
+    if (i > 10) {
         break;
     };
 
@@ -9,12 +9,21 @@ for(let i =0; i <= 20; i++){
 };
 
 
-let n =0;
-while( n <= 25){
-    if( n > 20 ){
+let n = 0;
+while (n <= 25) {
+    if (n > 20) {
         break;
     };
 
     console.log(n);
     n++;
 }
+
+
+for (let i = 25; i >= 10; i--) {
+    console.log(i);
+    
+    if (i <= 15) {
+        break;
+    };
+};
