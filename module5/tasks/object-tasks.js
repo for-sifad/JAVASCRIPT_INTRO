@@ -31,3 +31,14 @@ const student = {
     }
 };
 console.log(student.physics.marks);
+
+
+
+// 4: Count the number of properties.
+let student2 = {
+    name: 'Ariana Grande',
+    age: 21,
+    city: 'Gaibandha',
+    isStudent: true
+};
+console.log(Object.keys(student2).length)
