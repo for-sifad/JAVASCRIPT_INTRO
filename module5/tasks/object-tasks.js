@@ -41,4 +41,19 @@ let student2 = {
     city: 'Gaibandha',
     isStudent: true
 };
-console.log(Object.keys(student2).length)
+console.log(Object.keys(student2).length);
+
+
+
+// Loop through an object and print the key-value pairs with their types
+let myObject = {
+name: 'John Doe',
+age: 25,
+city: 'Example City',
+isStudent: true
+};
+
+const keys = Object.keys(myObject);
+for(const key of keys){
+    console.log(`key ${key} | type: ${myObject[key]}`);
+}
