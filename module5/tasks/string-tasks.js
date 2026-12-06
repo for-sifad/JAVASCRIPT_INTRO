@@ -29,3 +29,13 @@ sentence2 = sentence2.replaceAll('X', 'Y');
 console.log(sentence2);
 
 
+
+// task 4
+let sentence3 = 'Capitalize Every first Letter of each word in a String.';
+splitedSens = sentence3.split(' ');
+let capitalizedsen = '';
+for(let sen of splitedSens){
+    capitalizedsen = capitalizedsen +  sen[0].toUpperCase() + sen.slice(1) + ' ';F
+}
+console.log(capitalizedsen);
+
