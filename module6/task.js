@@ -2,7 +2,7 @@
 const colors = ['red', 'blue', 'green', 'yellow', 'orange'];
 
 const revColors = [];
-for(let color of colors){
+for (let color of colors) {
     revColors.unshift(color);
 };
 console.log(revColors);
@@ -13,8 +13,8 @@ console.log(revColors);
 const numbers = [12, 98, 5, 41, 23, 78, 46];
 
 const evenNumbers = [];
-for (let num of numbers){
-    if (num % 2 === 0){
+for (let num of numbers) {
+    if (num % 2 === 0) {
         evenNumbers.push(num);
     };
 };
@@ -25,7 +25,19 @@ console.log(evenNumbers);
 const names = ['Tom', 'Tim', 'Tin', 'Tik'];
 
 let concatNames = '';
-for (let name of names){
+for (let name of names) {
     concatNames = concatNames + name;
 };
 console.log(concatNames);
+
+
+
+// task 4: Reverse the words of a sentence. Only the position of the word will be reversed. check out the output.
+const statement = 'I am a hard working person';
+
+const splitedStatement = statement.split(' ');
+let revStatement = '';
+for (let split of splitedStatement) {
+    revStatement = split + ' ' + revStatement;
+};
+console.log(revStatement)
