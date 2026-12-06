@@ -19,3 +19,13 @@ for (let num of numbers){
     };
 };
 console.log(evenNumbers);
+
+
+// task 3: Use a for...of loop to concatenate all the elements of an array into a single string.
+const names = ['Tom', 'Tim', 'Tin', 'Tik'];
+
+let concatNames = '';
+for (let name of names){
+    concatNames = concatNames + name;
+};
+console.log(concatNames);
