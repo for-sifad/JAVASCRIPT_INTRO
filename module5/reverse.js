@@ -8,7 +8,6 @@ for(latter of sentence){
 console.log(reverse1);
 
 
-
 // method: 2
 let reverse2 = '';
 for(let i =0; i < sentence.length; i++){
