@@ -1,6 +1,5 @@
 // task 1
 const sentence = 'Count how many times a string has the letter a';
-
 let count = 0;
 for (let i = 1; i <= sentence.length; i++) {
     if (sentence[i] === 'a' || sentence[i] === 'A') {
@@ -20,3 +19,13 @@ if (sentence.toLowerCase().includes('a')
     && sentence.toLowerCase().includes('u')) {
     console.log('this string contains all the vowels.');
 };
+
+
+
+// task 3
+let sentence2 = 'If a given string has either x, replace x by y. if the given string has X, replace it by Y.';
+sentence2 = sentence2.replaceAll('x', 'y');
+sentence2 = sentence2.replaceAll('X', 'Y');
+console.log(sentence2);
+
+
