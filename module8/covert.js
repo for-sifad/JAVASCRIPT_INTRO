@@ -25,4 +25,4 @@ function milesToKiloMeters(miles){
 }
 
 const kiloMeters = milesToKiloMeters(100);
-console.log(kiloMeters);
+console.log(kiloMeters/*  */);
