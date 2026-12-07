@@ -12,3 +12,13 @@ function sumOfNumbers(num1, num2) {
 };
 
 sumOfNumbers(10, 40);
+
+
+function substraction (num1, num2){
+    const subs = num1 - num2;
+    console.log(subs);
+};
+
+const momAge = 38;
+const myAge = 19;
+substraction(momAge, myAge);
