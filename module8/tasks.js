@@ -22,3 +22,24 @@ function countNumbers(array, num) {
 const numbers = [5, 6, 11, 12, 98, 5];
 const countNum = countNumbers(numbers, 5);
 console.log(countNum);
+
+
+// task 3: Write a function to count the number of vowels in a string.
+function countVowels(sentence) {
+    let count = 0;
+    for (let sen of sentence) {
+        let latter = sen.toLowerCase();
+        if (latter === 'a' ||
+            latter === 'e' ||
+            latter === 'i' ||
+            latter === 'o' ||
+            latter === 'u') {
+            count++;
+        };
+    };
+    return count;
+}
+
+const sentence = 'I am learning Programming to become a programmer.';
+const countOfVowels = countVowels(sentence);
+console.log(countOfVowels);
