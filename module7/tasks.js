@@ -25,7 +25,22 @@ function makeAvg(array, size) {
         total = arr + total;
     };
     return total / size;
-}
+};
 
 const avg = makeAvg([10, 20, 30, 40, 50], 5);
-console.log(avg)
+console.log(avg);
+
+
+// task 4: Write a function called countZero() which will take a binary string as parameter and count how many 0’s are there in that string
+function countZero(binary) {
+    let count = 0;
+    for (let bin of binary) {
+        if (bin === '0') {
+            count++;
+        }
+    }
+    return count;
+}
+
+const zero = countZero('010110010100011010');
+console.log(zero)
