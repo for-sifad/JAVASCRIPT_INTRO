@@ -43,3 +43,19 @@ function countVowels(sentence) {
 const sentence = 'I am learning Programming to become a programmer.';
 const countOfVowels = countVowels(sentence);
 console.log(countOfVowels);
+
+
+// task 4: Write a function to find the longest word in a given string.
+function longestWord(sentence) {
+    const seperatedWords = sentence.split(' ');
+    let longestWord = '';
+    for (let long of seperatedWords) {
+        if (long.length > longestWord.length) {
+            longestWord = long;
+        };
+    };
+    return longestWord;
+};
+
+const longWord = longestWord(sentence);
+console.log(longWord);
