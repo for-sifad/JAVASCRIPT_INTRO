@@ -26,7 +26,6 @@ function makeAvg(array, size) {
     };
     return total / size;
 };
-
 const avg = makeAvg([10, 20, 30, 40, 50], 5);
 console.log(avg);
 
@@ -37,10 +36,20 @@ function countZero(binary) {
     for (let bin of binary) {
         if (bin === '0') {
             count++;
-        }
-    }
+        };
+    };
     return count;
-}
-
+};
 const zero = countZero('010110010100011010');
-console.log(zero)
+console.log(zero);
+
+
+// task 5: Write a function called oddEven() which takes an integer value and tells whether this value is even or odd. If even return Even. If odd return Odd
+function oddEven(number){
+    if(number % 2 === 0){
+        return 'even';
+    };
+    return 'odd';
+};
+const oddOrEven = oddEven(10);
+console.log(oddOrEven);
