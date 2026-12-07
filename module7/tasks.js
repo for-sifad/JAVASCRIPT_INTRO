@@ -17,3 +17,15 @@ function evenOdd(number) {
 const final = evenOdd(10);
 console.log(final);
 
+
+// task 3: Write a function called makeAvg() which will take an array of integers and the size of that array and return the average of those values
+function makeAvg(array, size) {
+    let total = 0;
+    for (let arr of array) {
+        total = arr + total;
+    };
+    return total / size;
+}
+
+const avg = makeAvg([10, 20, 30, 40, 50], 5);
+console.log(avg)
