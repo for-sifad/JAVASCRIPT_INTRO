@@ -4,3 +4,4 @@ const frinds = ['sifad', 'saiful', 'juthi', 'jidni'];
 
 // mixed array (not recommended)
 mixedArray = [99, 'sifad', true, 99.9];
+
