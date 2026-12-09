@@ -92,3 +92,5 @@ const employees = [
 ];
 const salary = totalSalary(employees);
 console.log(salary);
+
+
