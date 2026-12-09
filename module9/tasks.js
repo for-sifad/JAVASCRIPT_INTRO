@@ -47,3 +47,27 @@ const total = calculateElectronicsBudget(3, 3, 6);
 console.log(total);
 
 
+// task 4: write a JavaScript function named findAveragePhonePrice that takes this array as input and returns the average price of phone.
+function findAveragePhonePrice(array) {
+    let priceArr = [];
+    let sum = 0;
+    for (const arr of array) {
+        priceArr.push(arr.price);
+        sum = sum + arr.price;
+    };
+
+    const arrayLength = priceArr.length;
+    return sum / arrayLength;
+};
+
+const phones = [
+    { model: "PhoneA", brand: "Iphone", price: 95000 },
+    { model: "PhoneB", brand: "Samsung", price: 40000 },
+    { model: "PhoneC", brand: "Oppo", price: 26000 },
+    { model: "PhoneD", brand: "Nokia", price: 35000 },
+    { model: "PhoneE", brand: "Iphone", price: 105000 },
+    { model: "PhoneF", brand: "HTC", price: 48000 },
+];
+const avg = findAveragePhonePrice(phones);
+console.log(avg);
+
