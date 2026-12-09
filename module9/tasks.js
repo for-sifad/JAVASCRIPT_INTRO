@@ -28,3 +28,22 @@ function lowestFrind(array) {
 const friends = ['rahim', 'robin', 'rafi', 'ron', 'rashed'];
 const friend = lowestFrind(friends);
 console.log(friend);
+
+
+// task 3: Your task is to calculate the total budget required to buy electronics.
+function calculateElectronicsBudget(laptop, tablet, mobile) {
+    const laptopPrice = 35000;
+    const tabletPrice = 15000;
+    const mobilePrice = 20000;
+
+    const totalLaptopPrice = laptop * laptopPrice;
+    const totalTabletPrice = tablet * tabletPrice;
+    const totalMobilePrice = mobile * mobilePrice;
+
+    return totalLaptopPrice + totalTabletPrice + totalMobilePrice;
+};
+
+const total = calculateElectronicsBudget(3, 3, 6);
+console.log(total);
+
+
